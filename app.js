@@ -56,6 +56,15 @@ function render() {
 /* Enlace a la carpeta de Google Drive con todos los certificados (pega aquí el enlace) */
 const DRIVE_URL = 'https://drive.google.com/drive/folders/1V1L3eHxN7ghymBj-H7Aqstnak63oFwho?usp=drive_link';
 if (DRIVE_URL) { $('#driveLink').href = DRIVE_URL; $('#driveLink').hidden = false; }
+/* Contacto: pega aquí tus enlaces de LinkedIn e Instagram */
+const LINKEDIN_URL = '', INSTAGRAM_URL = '';
+[['#ctLi', LINKEDIN_URL], ['#ctIg', INSTAGRAM_URL]].forEach(([s, u]) => {
+  if (!u) return; const a = $(s); a.href = u; a.hidden = false; a.querySelector('small').textContent = u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+});
+$('#cform').onsubmit = e => {
+  e.preventDefault(); const f = e.target;
+  location.href = 'mailto:laiasmm2009@gmail.com?subject=' + encodeURIComponent(I18N[lang].ct_subj + ' – ' + f.n.value) + '&body=' + encodeURIComponent(f.m.value + '\n\n— ' + f.n.value);
+};
 const closeLb = () => { $('#lightbox').hidden = true; };
 $('#lbClose').onclick = closeLb; $('#lightbox').onclick = e => { if (e.target.id === 'lightbox') closeLb(); };
 
@@ -92,7 +101,7 @@ const panel = $('#panel'), scrim = $('#scrim');
 function openPanel(id) {
   current = id;
   $$('.sheet').forEach(s => s.classList.toggle('show', s.dataset.sec === id));
-  panel.classList.add('on'); panel.classList.toggle('short', !['about','resume','certs','projects','hhep'].includes(id));
+  panel.classList.add('on'); panel.classList.remove('short');
   panel.setAttribute('aria-hidden', 'false'); panel.scrollTop = 0;
   scrim.classList.add('on');
   $$('#menu a').forEach(a => a.classList.toggle('on', a.dataset.sec === id));

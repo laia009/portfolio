@@ -168,6 +168,20 @@ mark.kw{background:linear-gradient(transparent 52%,rgba(255,95,162,.32) 52%);col
 .hnum{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;font:700 26px Fredoka;color:#fff;flex:none;box-shadow:0 8px 18px rgba(20,30,70,.15)}
 .h1 .hnum{background:var(--projects)}.h2 .hnum{background:var(--hhep)}.h3 .hnum{background:var(--certs)}
 .h4 .hnum{background:var(--resume)}.h5 .hnum{background:var(--about)}.h6 .hnum{background:var(--contact)}
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.ct{display:flex;gap:12px;align-items:flex-start;background:var(--soft);border-radius:18px;padding:16px;color:inherit;text-decoration:none;transition:transform .2s,box-shadow .2s}
+a.ct:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(20,30,70,.12)}
+.ct[hidden]{display:none}
+.ci{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:#fff;flex:none;box-shadow:0 4px 12px rgba(20,30,70,.08)}
+.ct>div{min-width:0}.ct b{display:block;font:600 16px Fredoka}.ct small{display:block;color:var(--mut);font-size:13.5px;overflow-wrap:anywhere}
+.ctb{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}.ctb a{font:600 13px Fredoka;padding:5px 12px;border-radius:999px;background:#fff;color:#ff4f9a;text-decoration:none}
+.ctb a.wa{background:#25d366;color:#fff}
+.cform{display:grid;gap:12px;background:var(--soft);border-radius:18px;padding:18px}
+.cform label span{display:block;font:600 14px Fredoka;margin-bottom:4px}
+.cform input,.cform textarea{width:100%;box-sizing:border-box;border:2px solid #e4e0fb;border-radius:12px;padding:10px 12px;font:inherit;background:#fff;resize:vertical}
+.cform input:focus,.cform textarea:focus{outline:none;border-color:#ff4f9a}
+.cform .btn{justify-self:start;border:0;cursor:pointer;font-family:inherit}
+@media(max-width:600px){.contacts{grid-template-columns:1fr}}
 .h7 .hnum{background:linear-gradient(135deg,#10b981,#2f80ed)}
 .bal{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
 .bc{background:var(--soft);border-radius:18px;padding:16px 16px 16px 18px;border-left:6px solid var(--c)}
