@@ -57,9 +57,9 @@ function render() {
 const DRIVE_URL = 'https://drive.google.com/drive/folders/1V1L3eHxN7ghymBj-H7Aqstnak63oFwho?usp=drive_link';
 if (DRIVE_URL) { $('#driveLink').href = DRIVE_URL; $('#driveLink').hidden = false; }
 /* Contacto: pega aquí tus enlaces de LinkedIn e Instagram */
-const LINKEDIN_URL = '', INSTAGRAM_URL = '';
-[['#ctLi', LINKEDIN_URL], ['#ctIg', INSTAGRAM_URL]].forEach(([s, u]) => {
-  if (!u) return; const a = $(s); a.href = u; a.hidden = false; a.querySelector('small').textContent = u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+const LINKEDIN_URL = '', INSTAGRAM_URL = 'https://www.instagram.com/laia.009/';
+[['#ctLi', LINKEDIN_URL], ['#ctIg', INSTAGRAM_URL, '@laia.009']].forEach(([s, u, txt]) => {
+  if (!u) return; const a = $(s); a.href = u; a.hidden = false; a.querySelector('small').textContent = txt || u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 });
 $('#cform').onsubmit = e => {
   e.preventDefault(); const f = e.target;
