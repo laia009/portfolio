@@ -168,6 +168,12 @@ mark.kw{background:linear-gradient(transparent 52%,rgba(255,95,162,.32) 52%);col
 .hnum{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;font:700 26px Fredoka;color:#fff;flex:none;box-shadow:0 8px 18px rgba(20,30,70,.15)}
 .h1 .hnum{background:var(--projects)}.h2 .hnum{background:var(--hhep)}.h3 .hnum{background:var(--certs)}
 .h4 .hnum{background:var(--resume)}.h5 .hnum{background:var(--about)}.h6 .hnum{background:var(--contact)}
+.h7 .hnum{background:linear-gradient(135deg,#10b981,#2f80ed)}
+.bal{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.bc{background:var(--soft);border-radius:18px;padding:16px 16px 16px 18px;border-left:6px solid var(--c)}
+.bc span{font-size:28px;display:block}.bc b{display:block;font:600 17px Fredoka;color:var(--c);margin:4px 0 6px}.bc p{font-size:14px;color:#47456a}
+.bc.fis{--c:#10b981}.bc.soc{--c:#ff4f9a}.bc.men{--c:#2f80ed}.bc.esp{--c:#a855f7}
+@media(max-width:600px){.bal{grid-template-columns:1fr}}
 .ww{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
 .wday{background:var(--soft);border-radius:18px;padding:14px;text-align:center}
 .wday span{font-size:28px;display:block}.wday b{display:block;font:600 15px Fredoka;margin:4px 0}.wday p{font-size:14px;color:#47456a}
